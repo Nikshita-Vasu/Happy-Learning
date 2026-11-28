@@ -46,7 +46,7 @@ conn.java – Database connection using config.properties
 
 Clone this repository:
 ```
-git clone https://github.com/Dhanshree37/HappyLearning.git
+git clone https://github.com/Nikshita-Vasu/Happy-Learning.git
 ```
 Create a MySQL database named swing_demo and import the SQLQueries.sql script.
 
