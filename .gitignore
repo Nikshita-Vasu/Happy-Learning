@@ -1,0 +1,36 @@
+# Ignore build output folders
+/build/
+/dist/
+
+# Ignore NetBeans private config
+nbproject/private/
+
+# Ignore class files and logs
+*.class
+*.log
+
+# Ignore IDE-specific metadata
+*.iml
+.idea/
+.vscode/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore generated documentation and temporary files
+doc/
+*.tmp
+*.bak
+
+# Ignore compiled JARs if present
+*.jar
+
+# Optional: Ignore test folder if not used
+/test/
+
+# Ignore HTML or manifest builds if generated
+*.html
+
+# Config file with sensitive data
+config.properties
