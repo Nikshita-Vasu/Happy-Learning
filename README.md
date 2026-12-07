@@ -67,5 +67,14 @@ Run the project in NetBeans or your preferred Java IDE.
 
 ---
 
+**Team**
+
+This project was built by a team of 4:
+
+Nikshita Vasu
+Dhanshree Patil
+Tanuja Yadav
+Jeeya Patil
+
 ### 📄 License
 This project is built for academic use. You may fork and customize it for learning purposes.
